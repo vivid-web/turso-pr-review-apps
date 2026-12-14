@@ -23,13 +23,13 @@
 		"zod": "^3.25.76"
 	},
 	"devDependencies": {
-		"@types/node": "^22.20.7",
-		"@vercel/ncc": "^0.45.0",
+		"@types/node": "^22.20.8",
+		"@vercel/ncc": "^0.45.1",
 		"dotenv-cli": "^8.0.0",
 		"husky": "^9.1.7",
 		"lint-staged": "^16.4.0",
-		"prettier": "^3.10.2",
+		"prettier": "^3.10.3",
 		"typescript": "^5.9.3"
 	},
-	"packageManager": "pnpm@10.34.9"
+	"packageManager": "pnpm@10.34.10"
 }
